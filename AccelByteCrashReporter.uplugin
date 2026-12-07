@@ -1,0 +1,34 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "3.1.0",
+  "FriendlyName": "AGS Crash Reporter",
+  "Description": "AGS Crash Reporter sends the crashes of your Unreal game to AccelByte Gaming Services (AGS).",
+  "Category": "Engine Tools",
+  "CreatedBy": "AccelByte Inc.",
+  "CreatedByURL": "https://accelbyte.io",
+  "DocsURL": "https://docs.blackbox.accelbyte.io/",
+  "MarketplaceURL": "",
+  "SupportURL": "",
+  "EnabledByDefault": true,
+  "CanContainContent": false,
+  "IsBetaVersion": false,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "AccelByteCrashReporter",
+      "Type": "Runtime",
+      "LoadingPhase": "PreLoadingScreen",
+      "PlatformAllowList": [
+        "Win64"
+      ]
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "AccelByteUe4Sdk",
+      "Enabled": true,
+      "Optional": true
+    }
+  ]
+}
